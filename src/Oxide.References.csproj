@@ -11,7 +11,7 @@
     <RepositoryUrl>https://github.com/OxideMod/Oxide.References</RepositoryUrl>
     <PackageIconUrl>icon.png</PackageIconUrl>
     <PackageProjectUrl>$(RepositoryUrl)</PackageProjectUrl>
-    <TargetFrameworks>net48;netstandard2.0;netstandard2.1</TargetFrameworks>
+    <TargetFrameworks>net48;netstandard2.0;netstandard2.1;net11.0</TargetFrameworks>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
     <NoWarn>NU1701;NU5128</NoWarn>
